@@ -1,0 +1,4 @@
+name: projects/knowledgecatalogdeployment/policies/iam.allowedPolicyMemberDomains
+spec:
+  rules:
+  - allowAll: true

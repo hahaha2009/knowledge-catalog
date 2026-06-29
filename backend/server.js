@@ -88,7 +88,7 @@ const apiLimiter = rateLimit({
 
 
 
-const whitelist = []; // Your allowed origins
+const whitelist = ['http://localhost:8080', 'http://localhost:5173']; // Your allowed origins
 // Use the cors middleware with options for all routes
 app.use((req, res, next) => {
   const origin = req.headers.origin;
